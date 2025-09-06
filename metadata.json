@@ -1,6 +1,6 @@
 {
-  "name": "Smooth Peanut Token",
-  "symbol": "SMOOTH",
-  "description": "A Solana token representing smooth peanut butter lovers worldwide.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Peanut_Butter.jpg/320px-Peanut_Butter.jpg"
+  "name": "Solana Bootcamp Token",
+  "symbol": "BOOT",
+  "description": "A sample token created during the Solana Bootcamp. Used for learning how to mint, transfer, and manage SPL tokens on Solana.",
+  "image": "https://cryptologos.cc/logos/solana-sol-logo.png"
 }
